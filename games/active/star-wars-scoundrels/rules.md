@@ -1,52 +1,132 @@
-# Star Wars Scoundrel: Smuggler's Run - Complete Rules
+# Star Wars Scoundrel: Debt Run - Complete Rules
 
 ## Game Overview
-A solo card game where you play as a smuggler in the Star Wars galaxy, working to earn enough credits to buy the legendary Millennium Falcon. Each game consists of multiple 5-run campaigns, with persistent credit tracking between campaigns.
+You're a smuggler who owes **2,500 credits to Jabba the Hutt** after a deal went bad. You have exactly **15 runs** across 3 campaigns to pay off your debt completely, or face the consequences. Each run is a desperate attempt to earn enough credits to stay alive while working toward freedom.
 
-**Ultimate Goal**: Save 3,000 credits to purchase the Millennium Falcon and win the game!
+**Ultimate Goal**: Pay off your 2,500 credit debt to Jabba within 15 runs and escape with your life!
 
 ---
 
 ## Components Required
 - **Disney Parks Sabacc Deck** (62 cards): +1 to +10 and -1 to -10 in 3 suits (Circles, Squares, Triangles), plus 2 Sylops (0 value)
 - **Two 6-sided dice** (preferably different colors/shapes)
-- **Campaign log sheet** (for tracking credits and progress)
+- **Debt tracking sheet** (for managing payments and consequences)
 - **Upgrade tracking sheet** (for ship modifications)
 
 ---
 
 ## Setup
 
-### Campaign Setup
-1. Start with **22 Health Points**
-2. Start with **0 Credits**
-3. Choose up to **3 upgrades** (1 Hull, 1 Systems, 1 Crew) from owned upgrades
-4. Set campaign run counter to 1
+### Game Setup
+1. **Starting Debt**: 2,500 credits owed to Jabba the Hutt
+2. **Starting Health**: 22 Health Points
+3. **Starting Credits**: 0 (all previous earnings went to the bad deal)
+4. **Run Counter**: 1 of 15 total runs
+5. **Heat Level**: 1 (Jabba's patience level)
+
+### Campaign Setup (Every 5 runs)
+1. **Check debt status** and calculate minimum payment due
+2. **Choose equipped upgrades** (1 Hull, 1 Systems, 1 Crew)
+3. **Apply heat penalties** if payments are behind
+4. **Reset for next 5 runs**
 
 ### Run Setup
 1. **Roll both dice** to determine:
    - Run conditions (gameplay modifiers)
    - Sector location (narrative flavor)
 2. **Shuffle the Sabacc deck**
-3. **Set health** to starting value (22 + any hull upgrades)
+3. **Set health** to starting value (22 + hull upgrades - heat penalties)
 4. **Apply run condition bonuses** (extra credits, etc.)
+
+---
+
+## Debt Management System
+
+### The Debt
+- **Total Owed**: 2,500 credits to Jabba the Hutt
+- **Interest**: None (Jabba's "generous" - he just wants his money)
+- **Minimum Payments**: 300 credits due every campaign (every 5 runs)
+- **Time Limit**: 15 runs total to pay off completely
+
+### Heat Level (Jabba's Patience)
+Your current standing with Jabba affects the game:
+
+#### Heat Level 1: "Disappointed" (Default)
+- No penalties
+- Normal run conditions
+
+#### Heat Level 2: "Annoyed" (Missed 1 payment)
+- Start each run with -2 HP
+- All enemy damage +1
+- Debt increases by 200 credits
+
+#### Heat Level 3: "Furious" (Missed 2 payments)
+- Start each run with -4 HP
+- All enemy damage +2
+- Debt increases by 400 credits
+- Bounty hunters: Imperial cards appear on 7+ (instead of 9-10)
+
+#### Heat Level 4: "Sending Enforcers" (Missed 3 payments)
+- Start each run with -6 HP
+- All enemy damage +3
+- Debt increases by 600 credits
+- Bounty hunters: Imperial cards appear on 5+
+- **Final Warning**: Must pay 500+ credits next campaign or GAME OVER
+
+### Payment Schedule
+- **Campaign 1** (Runs 1-5): 300 credits minimum due
+- **Campaign 2** (Runs 6-10): 300 credits minimum due
+- **Campaign 3** (Runs 11-15): All remaining debt must be paid
 
 ---
 
 ## Game Flow
 
-### Campaign Structure
-- **1 Campaign = 5 Runs**
-- **1 Run = 1 Smuggling Job**
-- Credits persist between runs and campaigns
-- After 5 runs, visit the Ship Upgrade Shop
+### Campaign Structure (5 runs each)
+- **Campaign 1**: Establish earnings, build upgrade base
+- **Campaign 2**: Serious debt reduction with enhanced capabilities
+- **Campaign 3**: Final push to freedom or face the consequences
 
 ### Individual Run Flow
 1. **Roll Dice** (run conditions + sector)
-2. **Deal 4 Sectors** (4 cards face down)
-3. **Navigate Sectors** (resolve each card)
-4. **Calculate Payout** (cargo value + bonuses)
-5. **Check Run Success/Failure**
+2. **Apply Heat Penalties** (health reduction, enemy bonuses)
+3. **Deal 4 Sectors** (4 cards face down)
+4. **Navigate Sectors** (resolve each card)
+5. **Calculate Payout** (cargo value + bonuses)
+6. **Update Run Counter** (X of 15 total)
+
+### Campaign End Sequence
+1. **Calculate total credits earned** from 5 runs
+2. **Make debt payment** (minimum 300 credits or face heat increase)
+3. **Visit upgrade shop** with remaining credits
+4. **Check victory/defeat conditions**
+5. **Prepare for next campaign** (or endgame)
+
+---
+
+## Victory and Defeat Conditions
+
+### Victory Conditions
+- **Complete Freedom**: Pay off all 2,500 credits within 15 runs
+- **Narrow Escape**: Reduce debt to under 500 credits by run 15 (you disappear into the Outer Rim)
+
+### Defeat Conditions
+- **Jabba's Wrath**: Heat Level reaches 4 and you can't pay 500+ credits
+- **Time's Up**: After 15 runs, you still owe 500+ credits
+- **Death**: Health drops to 0 during any run (bounty hunters got you)
+
+### Endgame Scenarios
+#### Complete Victory (0 debt, runs remaining)
+*"You transfer the final credits to Jabba's account. Free at last, you disappear into hyperspace with a clean slate and hard-earned experience."*
+
+#### Narrow Victory (under 500 debt after 15 runs)
+*"It's not everything you owe, but it's enough. You vanish into the Unknown Regions before Jabba realizes you're gone. Freedom has a price, and you've paid it."*
+
+#### Debt Defeat (500+ debt after 15 runs)
+*"Time's up. Jabba's enforcers find your ship at the spaceport. Some debts can't be outrun forever."*
+
+#### Heat Death (Heat Level 4 failure)
+*"The bounty hunters were faster than your hyperdrive. Jabba always collects, one way or another."*
 
 ---
 
@@ -56,8 +136,9 @@ A solo card game where you play as a smuggler in the Star Wars galaxy, working t
 1. **Choose a sector** (face-down card) to enter
 2. **Reveal the card**
 3. **Resolve card effect** based on type and value
-4. **Check health** (if 0 or below, run fails)
-5. **Repeat** until all 4 sectors cleared or run fails
+4. **Apply heat penalties** to enemy damage
+5. **Check health** (if 0 or below, game over)
+6. **Repeat** until all 4 sectors cleared or dead
 
 ### Card Resolution
 
@@ -71,9 +152,9 @@ A solo card game where you play as a smuggler in the Star Wars galaxy, working t
   - *Effect*: Negate damage from one enemy card
 
 #### Negative Cards (-1 to -10) - Harmful
-- **Circles (Imperials)**: Take damage equal to absolute value
-- **Squares (Pirates)**: Take damage equal to absolute value
-- **Triangles (Hazards)**: Take damage equal to absolute value
+- **Circles (Imperials)**: Take damage equal to absolute value **+ heat bonus**
+- **Squares (Pirates)**: Take damage equal to absolute value **+ heat bonus**
+- **Triangles (Hazards)**: Take damage equal to absolute value **+ heat bonus**
 - *Note*: Equipped weapons can negate damage from these cards
 
 #### Special Cards
@@ -81,146 +162,99 @@ A solo card game where you play as a smuggler in the Star Wars galaxy, working t
 
 ---
 
-## Run Conditions (Dice Results)
-
-Roll both dice at start of each run. Each die result provides a different benefit:
-
-### Die 1 Results
-1. **Enhanced Repairs**: All repair cards heal +1 HP
-2. **Cargo Bonus**: Cargo worth +2 credits per point
-3. **Hazard Resistance**: All hazard damage reduced by 1
-4. **Weapon Efficiency**: All weapons usable one extra time
-5. **Startup Credits**: Begin run with +2 credits
-6. **Free Skip**: Skip one sector for free this run
-
-### Die 2 Results
-*Uses same table as Die 1 - both dice can provide the same bonus*
-
----
-
-## Sector Table (Narrative Flavor)
-
-Combine both dice (6×6 = 36 locations) for mission setting:
-
-| Die 1 | Die 2 | Location | Description |
-|-------|-------|----------|-------------|
-| 1 | 1 | Tatooine | Desert smuggler haven |
-| 1 | 2 | Naboo | Peaceful core world |
-| 1 | 3 | Alderaan (Pre-destruction) | Noble diplomatic mission |
-| 1 | 4 | Coruscant Lower Levels | Urban underground |
-| 1 | 5 | Kashyyyk | Wookiee homeworld |
-| 1 | 6 | Dagobah | Mysterious swamp world |
-| 2 | 1 | Hoth | Rebel ice base |
-| 2 | 2 | Bespin (Cloud City) | Gas mining operation |
-| 2 | 3 | Endor | Forest moon |
-| 2 | 4 | Jakku | Junkyard wasteland |
-| 2 | 5 | Ryloth | Twi'lek homeworld |
-| 2 | 6 | Sullust | Industrial world |
-| 3 | 1 | Mustafar | Volcanic mining world |
-| 3 | 2 | Kamino | Ocean cloning facility |
-| 3 | 3 | Geonosis | Droid factory planet |
-| 3 | 4 | Utapau | Sinkhole cities |
-| 3 | 5 | Mygeeto | Crystal world |
-| 3 | 6 | Felucia | Jungle planet |
-| 4 | 1 | Death Star | Imperial superweapon |
-| 4 | 2 | Imperial Fleet | Star Destroyer convoy |
-| 4 | 3 | Kuat Drive Yards | Shipbuilding facility |
-| 4 | 4 | Lothal | Imperial occupation |
-| 4 | 5 | Scarif | Imperial data vault |
-| 4 | 6 | Jedha | Ancient Jedi world |
-| 5 | 1 | Kessel | Spice mines |
-| 5 | 2 | Nar Shaddaa | Smuggler's moon |
-| 5 | 3 | Ord Mantell | Junk dealer haven |
-| 5 | 4 | Outer Rim Asteroid Belt | Hidden routes |
-| 5 | 5 | Hutt Space Convoy | Gangster territory |
-| 5 | 6 | Corporate Sector | Business world |
-| 6 | 1 | Rebel Rendezvous | Secret meeting |
-| 6 | 2 | Imperial Patrol Sector | Dangerous transit |
-| 6 | 3 | Smuggler's Den | Underground network |
-| 6 | 4 | Unknown Regions | Uncharted space |
-| 6 | 5 | Hyperspace Route | Between systems |
-| 6 | 6 | The Maw | Dangerous space anomaly |
-
----
-
 ## Ship Upgrades (3-Slot System)
 
-Visit the upgrade shop between campaigns. You may own multiple upgrades but can only equip one per slot.
+The choice between debt payment and upgrades creates the core tension.
 
-### Hull Upgrades (Defense/Capacity)
-- **Reinforced Plating** (300 credits): +2 HP each run
-- **Expanded Cargo Hold** (200 credits): Cargo worth +1 credit per point
+### Hull Upgrades (Survival Under Pressure)
+- **Reinforced Plating** (300 credits): +2 HP each run (essential with heat penalties)
 - **Emergency Systems** (400 credits): Once per campaign, survive at 1 HP instead of dying
+- **Expanded Cargo Hold** (200 credits): Cargo worth +1 credit per point
 
-### Systems Upgrades (Information/Manipulation)
+### Systems Upgrades (Information & Control)
 - **Astromech Droid** (300 credits): Once per run, peek at top card before choosing
 - **Sensor Suite** (200 credits): Once per campaign, reroll both dice
 - **Hyperdrive Booster** (500 credits): Once per run, discard current hand and draw 4 new cards
 
-### Crew Upgrades (Abilities/Combat)
+### Crew Upgrades (Combat & Evasion)
 - **Smuggler Ally** (400 credits): Once per run, completely ignore one enemy card
 - **Sharp-Shooter** (300 credits): Once per run, one weapon becomes reusable again
 - **Escape Artist** (200 credits): Skip one sector even if you skipped the previous one
-- **Medic** (250 credits): Once per run, heal 3 HP for free
 
 ### Consumables
-- **Medpack** (40 credits): Heal 5 HP immediately (use anytime)
+- **Medpack** (40 credits): Heal 5 HP immediately (critical with heat penalties)
 
 ---
 
-## Victory and Defeat
+## Strategic Framework
 
-### Victory Conditions
-- **Ultimate Victory**: Accumulate 3,000 credits and purchase the Millennium Falcon
-- **Campaign Success**: Complete 5 runs with positive credit gain
+### Early Game Strategy (Campaign 1, Runs 1-5)
+- **Primary Goal**: Make first 300 credit payment to avoid Heat Level 2
+- **Upgrade Priority**: Survival first (Reinforced Plating), then income (Expanded Hold)
+- **Risk Tolerance**: Moderate - can't afford early death but need earnings
 
-### Defeat Conditions
-- **Run Failure**: Health drops to 0 or below during a sector
-- **Campaign Failure**: Fail all 5 runs in a campaign
-- **Game Over**: Fall too far behind on credits (optional house rule)
+### Mid Game Strategy (Campaign 2, Runs 6-10)
+- **Primary Goal**: Make 300 credit payment + significant debt reduction (500+ total)
+- **Upgrade Priority**: Income maximization and risk mitigation
+- **Risk Tolerance**: Higher - need big scores to make real progress
 
-### Campaign Completion
-After 5 runs:
-1. **Total credits earned** from all successful runs
-2. **Visit upgrade shop** to purchase improvements
-3. **Start next campaign** with remaining credits
-4. **Check for Falcon purchase** (3,000 credits = game won!)
+### End Game Strategy (Campaign 3, Runs 11-15)
+- **Primary Goal**: Pay off remaining debt completely
+- **Upgrade Priority**: All-in on earnings and survival
+- **Risk Tolerance**: Maximum - it's now or never
+
+---
+
+## Run Conditions (Dice Results)
+
+Roll both dice at start of each run. Each die result provides a different benefit:
+
+### Die Results (1-6)
+1. **Enhanced Repairs**: All repair cards heal +1 HP
+2. **Cargo Bonus**: Cargo worth +2 credits per point
+3. **Hazard Resistance**: All hazard damage reduced by 1 (stacks with heat penalties)
+4. **Weapon Efficiency**: All weapons usable one extra time
+5. **Startup Credits**: Begin run with +2 credits
+6. **Free Skip**: Skip one sector for free this run
 
 ---
 
 ## Examples
 
-### Example Turn
-1. Roll dice: 3 and 5 = Hazard Resistance + Startup Credits
-2. Start with 22 HP + 2 credits (die bonus)
-3. Draw 4 cards for sectors
-4. Choose first card: Reveal -6 Hazard (Triangles)
-5. Take 5 damage instead of 6 (hazard resistance)
-6. Health: 22 - 5 = 17 HP
-7. Continue to next sector...
+### Example Debt Payment Dilemma
+*Campaign 1 End: You earned 320 credits.*
+- **Option A**: Pay minimum 300 credits (debt: 2,200), keep 20 credits
+- **Option B**: Pay 120 credits (debt: 2,380, Heat Level 2), buy Reinforced Plating for 200 credits
+- **Analysis**: Option B gives you +2 HP per run but adds pressure and penalties
 
-### Example Payout
-- Collected cargo: +4 Squares, +2 Squares, +7 Squares = 13 total
-- Base value: 13 × 12 = 156 credits
-- With Expanded Hold upgrade: 13 × 13 = 169 credits
-- With die bonus (+2 per point): 13 × 15 = 195 credits
+### Example Heat Level Consequences
+*Campaign 2, Heat Level 2, facing -7 Imperial card:*
+- Base damage: 7 HP
+- Heat bonus: +1 HP
+- Total damage: 8 HP
+- *Without Reinforced Plating: 22-2 start = 20 HP, taking 8 = 12 HP remaining*
+- *The heat penalties make every encounter deadlier*
 
 ---
 
-## Optional Rules
+## Balance Notes
 
-### Debt Tracker
-- Start campaigns with 500 credit debt to Jabba
-- Must pay 100 credits per campaign or face bounty hunters
-- Bounty hunters add +2 to all enemy damage
+### Target Progression
+- **Average Run**: 60-120 credits (3-10 cargo points)
+- **Campaign 1**: 300-400 credits (make payment, small upgrade)
+- **Campaign 2**: 500-700 credits (make payment, serious debt reduction)
+- **Campaign 3**: 700-1200 credits (pay off remaining debt)
+- **Success Rate**: 70-80% runs successful (pressure demands efficiency)
 
-### Faction Reputation
-Track standing with three factions:
-- **Rebels**: Unlock safe house healing
-- **Empire**: Reduce bribe costs
-- **Underworld**: Better cargo prices
+### Pressure Points
+The game creates tension through:
+1. **Minimum payments** creating baseline pressure
+2. **Heat escalation** punishing missed payments severely
+3. **Upgrade vs debt** choice creating strategic dilemmas
+4. **Time limit** preventing indefinite grinding
+5. **Escalating consequences** raising stakes each campaign
 
 ### Difficulty Scaling
-- **Campaigns 1-2**: Standard rules
-- **Campaigns 3-4**: +1 damage from all enemies
-- **Campaigns 5+**: Imperial cards appear on 8+ instead of 9-10
+- Early game: Learn mechanics, establish baseline
+- Mid game: Heat penalties increase danger
+- Late game: All-or-nothing final push with maximum consequences

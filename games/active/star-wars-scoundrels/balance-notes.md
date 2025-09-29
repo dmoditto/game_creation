@@ -1,217 +1,252 @@
-# Star Wars Scoundrel: Balance & Economy Notes
+# Star Wars Scoundrel: Debt Run - Balance & Economy Analysis
 
-## Core Economy Analysis
+## Core Debt Economy
 
-### Target Game Length
-- **Ultimate Goal**: 3,000 credits for Millennium Falcon
-- **Estimated Campaigns**: 10-15 campaigns (50-75 individual runs)
-- **Campaign Length**: ~30-45 minutes per campaign
-- **Total Game Time**: 5-11 hours of gameplay
+### The Debt Trap
+- **Starting Debt**: 2,500 credits owed to Jabba the Hutt
+- **Time Limit**: Exactly 15 runs (3 campaigns of 5 runs each)
+- **Minimum Payments**: 300 credits per campaign (900 total minimum)
+- **Remaining Principal**: 1,600 credits that must be paid down
+- **Average per Run**: 167 credits just to break even (2,500 ÷ 15)
 
-### Credit Flow Targets
-
-#### Per Run Expectations
-- **Conservative Success**: 36-48 credits (3-4 cargo points × 12)
-- **Average Success**: 60-72 credits (5-6 cargo points × 12)
-- **Excellent Success**: 84-120 credits (7-10 cargo points × 12)
-- **Failure**: 0 credits
-
-#### Per Campaign Expectations (5 runs)
-- **Conservative Player**: 180-240 credits (3-4 successes)
-- **Average Player**: 240-360 credits (4-5 successes)
-- **Skilled Player**: 360-600 credits (5 successes, good cargo)
-
-#### Campaign-to-Falcon Timeline
-- **Conservative**: 13-17 campaigns (3,000 ÷ 180-240)
-- **Average**: 8-13 campaigns (3,000 ÷ 240-360)
-- **Skilled**: 5-8 campaigns (3,000 ÷ 360-600)
+### Pressure Economics
+Unlike accumulation games, this creates **debt pressure**:
+- **Minimum Payment Pressure**: 60 credits per run for payments alone
+- **Principal Reduction**: 107 credits per run to actually pay down debt
+- **Upgrade Competition**: Every credit spent on upgrades increases debt burden
+- **Heat Escalation**: Miss payments and the game becomes exponentially harder
 
 ---
 
-## Card Distribution Analysis
+## Heat Level Consequences
 
-### Deck Composition Impact
-- **Total Cards**: 62 (30 positive, 30 negative, 2 Sylop)
-- **Positive Rate**: 48.4% (30/62)
-- **Negative Rate**: 48.4% (30/62)
-- **Neutral Rate**: 3.2% (2/62)
+### Heat Level Escalation
+Each missed payment makes survival dramatically harder:
 
-### Expected Value per Card Draw
-#### Positive Cards (+1 to +10)
-- **Circles (Repairs)**: +1 to +10 HP (average +5.5 HP)
-- **Squares (Cargo)**: +1 to +10 credits (average +66 credits at 12cr/point)
-- **Triangles (Weapons)**: Variable defensive value
+#### Heat Level 1 (Default)
+- **Health**: 22 HP start
+- **Enemy Damage**: Base values
+- **Debt**: 2,500 credits
+- **Run Success Target**: 70-80%
 
-#### Negative Cards (-1 to -10)
-- **All Suits**: -1 to -10 damage (average -5.5 HP)
+#### Heat Level 2 (1 missed payment)
+- **Health**: 20 HP start (-2)
+- **Enemy Damage**: +1 to all enemies
+- **Debt**: 2,700 credits (+200)
+- **Run Success Target**: 60-70% (harder but manageable)
 
-### 4-Card Sector Expected Composition
-- **Expected Positive**: 1.94 cards
-- **Expected Negative**: 1.94 cards
-- **Expected Sylop**: 0.13 cards
+#### Heat Level 3 (2 missed payments)
+- **Health**: 18 HP start (-4)
+- **Enemy Damage**: +2 to all enemies
+- **Debt**: 3,100 credits (+600 total)
+- **Imperial Frequency**: 7+ instead of 9-10
+- **Run Success Target**: 40-60% (very dangerous)
 
----
-
-## Health Management Balance
-
-### Starting Health Analysis
-- **Base Health**: 22 HP
-- **Average Damage per Negative**: 5.5 HP
-- **Theoretical Survival**: ~4 negative cards without healing
-- **Practical Survival**: 2-3 negative cards (accounting for clustering)
-
-### Healing Sources
-1. **Repair Cards**: +1 to +10 HP (one per run limit)
-2. **Die Bonuses**: +1 HP to repairs (1/6 chance)
-3. **Crew Upgrades**: Medic (+3 HP once per run)
-4. **Hull Upgrades**: Reinforced Plating (+2 HP each run)
-5. **Consumables**: Medpack (+5 HP for 40 credits)
-
-### Health Economics
-- **Medpack Efficiency**: 5 HP per 40 credits = 8 credits per HP
-- **Opportunity Cost**: 40 credits = ~3.3 cargo points worth
-- **Break-Even**: Medpack saves run with 4+ cargo points
+#### Heat Level 4 (3 missed payments)
+- **Health**: 16 HP start (-6)
+- **Enemy Damage**: +3 to all enemies
+- **Debt**: 3,700 credits (+1,200 total)
+- **Imperial Frequency**: 5+ instead of 9-10
+- **Run Success Target**: 20-40% (near impossible)
+- **Final Warning**: Must pay 500+ next campaign or GAME OVER
 
 ---
 
-## Upgrade Economy Balance
+## Credit Flow Analysis
 
-### Early Game Priorities (Campaigns 1-3)
-**Budget**: 200-600 credits available
+### Target Earnings by Campaign
 
-| Upgrade | Cost | Break-Even Analysis |
-|---------|------|-------------------|
-| Expanded Cargo Hold | 200 | +1 credit/cargo × 5 runs = +5-25 credits/campaign |
-| Escape Artist | 200 | Saves 1 failed run = +60-120 credits saved |
-| Sensor Suite | 200 | Prevents 1 bad die combo/campaign = varies |
+#### Campaign 1 (Runs 1-5): Foundation
+- **Target Earnings**: 400-500 credits
+- **Minimum Payment**: 300 credits (avoid Heat Level 2)
+- **Available for Upgrades**: 100-200 credits
+- **Key Purchase**: Reinforced Plating (300cr) - may require partial payment
+- **Debt After**: 2,200-2,400 credits
 
-### Mid Game Options (Campaigns 4-7)
-**Budget**: 400-800 credits available
+#### Campaign 2 (Runs 6-10): Progression
+- **Target Earnings**: 600-800 credits
+- **Minimum Payment**: 300 credits
+- **Principal Reduction**: 300-500 credits
+- **Available for Upgrades**: 0-200 credits
+- **Heat Risk**: Moderate if behind on debt
+- **Debt After**: 1,200-1,700 credits
 
-| Upgrade | Cost | Value Analysis |
-|---------|------|---------------|
-| Reinforced Plating | 300 | +2 HP × 5 runs = survival insurance |
-| Astromech Droid | 300 | Information = better choices = more success |
-| Smuggler Ally | 400 | Negate 1 enemy/run × 5 = massive damage prevention |
+#### Campaign 3 (Runs 11-15): All or Nothing
+- **Target Earnings**: 1,200-1,700 credits
+- **Required Payment**: ALL remaining debt
+- **Upgrade Priority**: Survival at all costs
+- **Heat Risk**: Extreme if payments were missed
+- **Victory Condition**: 0 debt or <500 debt for narrow escape
 
-### Late Game Investments (Campaigns 8+)
-**Budget**: 600+ credits available
-
-| Upgrade | Cost | Strategic Value |
-|---------|------|-----------------|
-| Emergency Systems | 400 | Campaign-saving insurance |
-| Hyperdrive Booster | 500 | Ultimate escape from bad situations |
-| Slicer | 320 | Turn disasters into opportunities |
-
----
-
-## Difficulty Scaling Analysis
-
-### Base Game Difficulty
-- **Success Rate Target**: 60-80% run success
-- **Player Skill Factor**: Learning curve improves success over time
-- **Upgrade Power**: Mid-game upgrades significantly boost success rate
-
-### Optional Difficulty Modifiers
-
-#### Easier Variants
-- **+3 Starting Health**: 25 HP instead of 22
-- **Cargo Bonus**: 13 credits per point instead of 12
-- **Extra Sylop**: Add 1 more Sylop to deck
-
-#### Harder Variants
-- **Imperial Crackdown**: All enemy damage +1
-- **Economic Downturn**: 10 credits per cargo point
-- **Falcon Inflation**: 4,000 credits for Falcon
+### Per-Run Economics
+- **Conservative Success**: 60-80 credits (3-5 cargo points)
+- **Good Success**: 100-140 credits (6-8 cargo points)
+- **Excellent Success**: 160-200+ credits (9+ cargo points)
+- **Failure**: 0 credits (game over if too frequent)
 
 ---
 
-## Playtesting Metrics to Track
+## Strategic Balance Points
 
-### Run-Level Metrics
-- **Success/Failure Rate**: Target 60-80% success
-- **Average Damage Taken**: Should leave room for error
-- **Cargo Points Collected**: 3-8 points per successful run
-- **Weapon Usage Frequency**: How often are weapons useful?
+### The Core Tension: Upgrades vs Debt
+Every credit spent on upgrades increases debt pressure but improves earning potential:
 
-### Campaign-Level Metrics
-- **Net Credit Gain**: 200-400 credits per campaign
-- **Upgrade Purchase Patterns**: What do players buy first?
-- **Die Bonus Impact**: Which bonuses matter most?
-- **Failure Recovery**: Can players bounce back from bad campaigns?
+#### Early Game Dilemma (Campaign 1)
+**Scenario**: Earned 350 credits in Campaign 1
+- **Option A**: Pay minimum 300, keep 50 (safe but no upgrades)
+- **Option B**: Pay 50, buy Reinforced Plating 300 (risk Heat Level 2)
+- **Analysis**: Option B gives +10 HP total over next 10 runs but adds +1 damage to all enemies
 
-### Game-Level Metrics
-- **Campaigns to Falcon**: Target 8-15 campaigns
-- **Total Play Time**: 5-12 hours acceptable range
-- **Replay Value**: Do different upgrade paths feel distinct?
-- **Narrative Satisfaction**: Does the story arc feel complete?
+#### Mid Game Calculation (Campaign 2)
+**Scenario**: Campaign 2, Heat Level 2, earned 650 credits
+- **Option A**: Pay 600 total (back to Heat Level 1, debt: 1,700)
+- **Option B**: Pay 300 minimum (stay Heat Level 2, debt: 2,100), buy upgrades
+- **Analysis**: Option A reduces danger but leaves less earning potential for final push
+
+#### End Game All-In (Campaign 3)
+**Scenario**: Campaign 3 starts with 1,400 debt remaining
+- **Strategy**: All credits go to survival upgrades (medpacks, emergency systems)
+- **Risk**: Must earn 1,400+ credits in 5 runs or face consequences
+- **Average Needed**: 280 credits per run (very challenging)
+
+---
+
+## Upgrade Value Analysis
+
+### Hull Upgrades (Survival Value)
+- **Reinforced Plating (300cr)**: +2 HP × 10 remaining runs = 20 HP total
+  - *Break-even*: Saves 3-4 enemy encounters over game
+  - *Heat Value*: Essential at Heat Level 2+ where base HP drops
+- **Emergency Systems (400cr)**: Once per campaign death save
+  - *Break-even*: Must save a run worth 80+ credits
+  - *Heat Value*: More likely to be needed as heat increases
+- **Expanded Cargo Hold (200cr)**: +1 credit per cargo point
+  - *Break-even*: 200 cargo points over remaining runs (achievable)
+  - *Opportunity Cost*: 200 credits toward debt vs earning potential
+
+### Systems Upgrades (Information Value)
+- **Astromech Droid (300cr)**: Peek at cards before choosing
+  - *Break-even*: Must improve success rate enough to earn 300+ credits
+  - *Heat Value*: Information more valuable when every run matters
+- **Sensor Suite (200cr)**: Reroll dice once per campaign
+  - *Break-even*: Must generate 67+ credits per reroll
+  - *Timing*: Best used late in campaigns for maximum impact
+
+### Crew Upgrades (Combat Value)
+- **Smuggler Ally (400cr)**: Ignore one enemy per run
+  - *Break-even*: Must save 400+ credits worth of runs/health
+  - *Heat Value*: More valuable as enemy damage increases
+- **Escape Artist (200cr)**: Skip sectors despite previous skips
+  - *Break-even*: Must save runs worth 200+ credits
+  - *Heat Value*: Mobility becomes critical under pressure
+
+---
+
+## Playtesting Targets
+
+### Success Rate Metrics
+- **Campaign 1**: 70-80% run success (learning phase)
+- **Campaign 2**: 60-75% run success (pressure builds)
+- **Campaign 3**: 50-70% run success (desperation phase)
+- **Heat Level 2**: 50-65% run success (manageable difficulty increase)
+- **Heat Level 3**: 30-50% run success (very challenging)
+- **Heat Level 4**: 20-40% run success (near impossible, intended)
+
+### Credit Flow Validation
+- **Minimum Viable**: 300 credits per campaign (make payments only)
+- **Debt Reduction**: 500+ credits per campaign (actual progress)
+- **Victory Track**: 600+ credits per campaign (comfortable victory)
+- **Failure Track**: <300 credits per campaign (spiral into heat death)
+
+### Game Length Targets
+- **Total Play Time**: 2-4 hours (15 runs, 8-15 minutes per run)
+- **Decision Time**: Significant between-campaign upgrade vs debt choices
+- **Tension Arc**: Escalating pressure, not grinding
+
+---
+
+## Difficulty Scaling
+
+### Natural Progression
+The game creates organic difficulty scaling:
+1. **Campaign 1**: Learn mechanics, moderate pressure
+2. **Campaign 2**: Choose your pain (debt vs upgrades)
+3. **Campaign 3**: All-or-nothing survival
+
+### Heat Level Scaling
+Heat penalties create exponential difficulty:
+- **Heat 1→2**: Noticeable increase, still manageable
+- **Heat 2→3**: Major difficulty spike, strategic crisis
+- **Heat 3→4**: Near game-over state, last chance scenario
+
+### Player Skill Integration
+- **Novice Players**: May hit Heat Level 2-3, creates learning pressure
+- **Experienced Players**: Can optimize for Heat Level 1 maintenance
+- **Expert Players**: Might risk Heat Level 2 for strategic advantage
 
 ---
 
 ## Balance Adjustment Guidelines
 
 ### If Game is Too Easy
-1. **Reduce starting health** by 2-3 points
-2. **Increase Falcon cost** to 3,500 credits
-3. **Limit Sylop hyperjump** to once per campaign
-4. **Add failure consequences** (debt accumulation)
+1. **Increase debt** to 3,000 credits
+2. **Reduce time limit** to 12 runs (forcing 250 credits/run average)
+3. **Increase minimum payments** to 400 credits per campaign
+4. **Make heat penalties** more severe
 
 ### If Game is Too Hard
-1. **Increase cargo value** to 13-14 credits per point
-2. **Add extra Sylop** cards to deck
-3. **Reduce upgrade costs** by 20-30%
-4. **Allow multiple repairs** per run
+1. **Reduce debt** to 2,000 credits
+2. **Extend time limit** to 18 runs
+3. **Reduce minimum payments** to 250 credits per campaign
+4. **Soften heat penalties** (less HP reduction, less damage bonus)
 
-### If Games are Too Short
-1. **Increase Falcon cost** to 4,000+ credits
-2. **Reduce cargo value** to 10-11 credits per point
-3. **Add upgrade tiers** requiring multiple purchases
-
-### If Games are Too Long
-1. **Reduce Falcon cost** to 2,500 credits
-2. **Increase starting credits** by 50-100
-3. **Add campaign completion bonuses**
+### If Pacing is Wrong
+- **Too Rushed**: Add warning campaign before final deadline
+- **Too Slow**: Reduce total runs to 12 (4 campaigns of 3 runs)
+- **Lack of Tension**: Increase heat penalties
+- **Too Much Tension**: Add debt forgiveness mechanisms
 
 ---
 
-## Economic Simulation Results
+## Economic Simulation Framework
 
-### Monte Carlo Analysis (1000 simulated games)
-*Note: These would be actual playtest results*
+### Monte Carlo Variables
+- **Run Success Rate**: 40-80% based on player skill and heat level
+- **Cargo per Success**: 3-12 points based on risk-taking and luck
+- **Upgrade Purchase Timing**: Conservative vs aggressive strategies
+- **Payment Strategy**: Minimum payments vs principal reduction
 
-#### Conservative Player (60% run success rate)
-- **Average Campaigns to Falcon**: 14.2
-- **Total Game Time**: 8-9 hours
-- **Upgrade Strategy**: Safety-focused (Escape Artist, Reinforced Plating)
+### Failure Modes to Test
+1. **Death Spiral**: Early Heat Level 2-3 leading to impossible final campaign
+2. **Upgrade Trap**: Over-investing in upgrades, unable to make debt payments
+3. **Conservative Trap**: Making minimum payments but falling behind on principal
+4. **Gambling Addiction**: High-risk plays leading to run failures
 
-#### Average Player (70% run success rate)
-- **Average Campaigns to Falcon**: 10.8
-- **Total Game Time**: 6-7 hours
-- **Upgrade Strategy**: Balanced (mix of income and safety)
-
-#### Skilled Player (80% run success rate)
-- **Average Campaigns to Falcon**: 7.9
-- **Total Game Time**: 4-5 hours
-- **Upgrade Strategy**: Income-focused (Expanded Hold, risk mitigation)
+### Victory Paths to Validate
+1. **Conservative Path**: Steady payments, minimal upgrades, survive to narrow victory
+2. **Aggressive Path**: Strategic Heat Level 2 risk for better upgrades, big payoff
+3. **Comeback Path**: Early struggles followed by strong finish
+4. **Perfect Path**: Optimal play reaching complete freedom with runs to spare
 
 ---
 
 ## Designer Notes
 
-### Core Design Pillars
-1. **Risk/Reward Tension**: Every choice should involve meaningful trade-offs
-2. **Campaign Progression**: Each campaign should feel like forward progress
-3. **Upgrade Decisions**: Multiple viable strategies for reaching the Falcon
-4. **Failure Recovery**: Bad luck shouldn't end the game permanently
+### Core Tension Points
+The debt system creates multiple layers of pressure:
+1. **Immediate**: Can I survive this run?
+2. **Short-term**: Can I make the minimum payment?
+3. **Medium-term**: Am I falling behind on principal?
+4. **Long-term**: Can I pay off everything in time?
 
-### Key Balance Points
-- **Cargo vs Health**: Tension between survival and profit
-- **Upgrades vs Falcon**: Spending credits now vs saving for goal
-- **Information vs Action**: Planning vs execution choices
-- **Short-term vs Long-term**: Immediate survival vs campaign strategy
+### Psychological Elements
+- **Loss Aversion**: Avoiding heat levels feels worse than gaining upgrades
+- **Sunk Cost**: Past payments make giving up feel wasteful
+- **Time Pressure**: Deadline creates urgency unlike accumulation goals
+- **Risk/Reward**: Heat penalties make conservative play attractive but insufficient
 
-### Future Expansion Considerations
-- **Alternative Victory Conditions**: Different ship goals, reputation tracks
-- **Campaign Modules**: Special 5-run themed adventures
-- **Cooperative Mode**: Multi-player smuggling crew
-- **Legacy Elements**: Permanent campaign effects between games
+### Mechanical Elegance
+- **Single Resource**: Credits serve all functions (survival, upgrades, debt)
+- **Escalating Stakes**: Each campaign more critical than the last
+- **Player Agency**: Always meaningful choices, never purely random outcomes
+- **Thematic Integration**: Heat system reflects actual criminal debt consequences

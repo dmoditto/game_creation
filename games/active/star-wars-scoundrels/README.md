@@ -19,17 +19,17 @@
 - [ ] Ready for broader testing
 
 ## Core Concept
-You are a smuggler in the Star Wars galaxy working to earn enough credits to purchase the legendary Millennium Falcon. Each game consists of multiple 5-run campaigns with persistent credit tracking and ship upgrades.
+You're a smuggler who owes **2,500 credits to Jabba the Hutt** after a deal went bad. You have exactly **15 runs** across 3 campaigns to pay off your debt completely, or face deadly consequences. Each run is a desperate scramble to earn credits while staying one step ahead of bounty hunters.
 
 ## Victory Condition
-Save 3,000 credits to purchase the Millennium Falcon and achieve legendary smuggler status.
+Pay off your 2,500 credit debt to Jabba within 15 runs and escape with your life! Miss payments and face escalating heat levels that make survival nearly impossible.
 
 ## Key Mechanics
-- **Disney Parks Sabacc Deck**: 62-card deck with positive/negative values and suits
-- **Campaign Structure**: 5 runs per campaign, credits carry forward
-- **3-Slot Upgrade System**: Hull, Systems, and Crew ship modifications
-- **Dice Conditions**: Variable run modifiers for replay value
-- **Risk/Reward Navigation**: Choose which sectors to enter each run
+- **Debt Pressure System**: 300 credit minimum payments each campaign or face consequences
+- **Heat Levels**: Miss payments and Jabba sends bounty hunters (reduced health, increased enemy damage)
+- **Upgrade vs Debt Tension**: Spend credits on ship improvements or debt reduction?
+- **15-Run Time Limit**: No endless grinding - pay up or face the consequences
+- **Escalating Stakes**: Heat penalties make each campaign more dangerous than the last
 
 ## Development Notes
 [Track major decisions, what's working, what needs improvement]
